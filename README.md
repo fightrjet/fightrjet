@@ -2,7 +2,7 @@
 
 
   <pre>
-<img width="900" height="50" alt="bannr" src="https://github.com/user-attachments/assets/98b0242a-752f-4770-9b9b-f2272c3b955a" />
+<img width="850" height="50" alt="bannr" src="https://github.com/user-attachments/assets/98b0242a-752f-4770-9b9b-f2272c3b955a" />
 
 <p> fict + otherkin   ───   𝓎umeshipper </p> 
 
@@ -12,7 +12,7 @@
 <p>c + h encouraged always, especially if youre in the same fandom as one of my ponies :D !</p>
 
     i block/hide freely.
-    <img width="900" height="50" alt="bannr" src="https://github.com/user-attachments/assets/b8665dcd-60a6-4fb9-9265-af24b3322577" />
+    <img width="850" height="50" alt="bannr" src="https://github.com/user-attachments/assets/b8665dcd-60a6-4fb9-9265-af24b3322577" />
 
 </pre>
 
