@@ -11,7 +11,7 @@
 <br>
 <p>   ༄    <b>𝖈 + 𝖍</b>   𝖔𝖓𝖑𝖞   𝖜𝖎𝖙𝖍   <ins>𝖋𝖗𝖎𝖊𝖓𝖉𝖘</ins> ^_^  ͜𓏼 . </p>
 
-<p>𓏏  𓏏    𝖎  𝖇𝖑𝖔𝖈k/𝖍𝖎𝖉𝖊  𝖋𝖗𝖊𝖊𝖑𝖞   𓏏   </p>
+<p> 𓏏    𝖎  𝖇𝖑𝖔𝖈k/𝖍𝖎𝖉𝖊  𝖋𝖗𝖊𝖊𝖑𝖞   𓏏   </p>
     <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/8531bb05-a582-48e1-97ec-152010017853" />
 
     <img width="850" height="50" alt="bannr" src="https://github.com/user-attachments/assets/b8665dcd-60a6-4fb9-9265-af24b3322577" />
