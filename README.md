@@ -2,18 +2,18 @@
 
 
   <pre>
-  <img width="600" height="5" src="https://files.catbox.moe/883x70.webp" />
-<b> 
-<p> fict + otherkin   ───   𝓎umeshipper </p>
+<img width="900" height="50" alt="bannr" src="https://github.com/user-attachments/assets/98b0242a-752f-4770-9b9b-f2272c3b955a" />
+
+<p> fict + otherkin   ───   𝓎umeshipper </p> 
+
  <p>nonsharing</p>
-<img width="350" height="60" "alt="oushipartwo" src="https://github.com/user-attachments/assets/d1f73252-297a-4cf2-b929-c39eb5bee2ad" />
-<img width="350" height="340" "alt="johnpric" src="https://github.com/user-attachments/assets/88ffa2dd-ca3c-4519-ad21-57e473123e5e" />
-<img width="350" height="60" "alt="oushi" src="https://github.com/user-attachments/assets/cb8c21dc-e723-4237-b695-ad2a313ee72b" />
+<img width="450" height="440" alt="bye" src="https://github.com/user-attachments/assets/6d602794-bdee-494f-8ab0-aba2310fbb50" />
 <br>
 <p>c + h encouraged always, especially if youre in the same fandom as one of my ponies :D !</p>
- <img width="600" height="5" src="https://files.catbox.moe/883x70.webp" />
 
-i block/hide freely.
+    i block/hide freely.
+    <img width="900" height="50" alt="bannr" src="https://github.com/user-attachments/assets/b8665dcd-60a6-4fb9-9265-af24b3322577" />
+
 </pre>
 
 
